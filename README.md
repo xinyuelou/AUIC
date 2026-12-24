@@ -18,3 +18,17 @@ This project uses the following third-party open-source software:
 - vLLM (Apache-2.0) — https://github.com/vllm-project/vllm
 
 Full license texts are available in each project's repository.
+
+# Setup
+```bash
+#flashrag
+git clone https://github.com/RUC-NLPIR/FlashRAG.git
+cd FlashRAG
+pip install -e .
+#vllm
+pip install vllm
+#easyr1
+git clone https://github.com/RUC-NLPIR/FlashRAG.git
+cd FlashRAG
+pip install -e .
+```
