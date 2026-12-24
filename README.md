@@ -19,7 +19,7 @@ This project uses the following third-party open-source software:
 
 Full license texts are available in each project's repository.
 
-# Setup
+### Setup
 ```bash
 #flashrag
 git clone https://github.com/RUC-NLPIR/FlashRAG.git
