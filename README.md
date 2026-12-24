@@ -9,3 +9,12 @@ Due to the page limit, the full version including appendices is available on [ar
 ## 📁 Data
 
 You can find the regulation file at [Huggingface](https://huggingface.co/datasets/Holly301/AUIC/). Please download it to prepare for retrieval.
+
+## ⚙️ Install
+This project uses the following third-party open-source software:
+
+- EasyR1 (Apache-2.0) — https://github.com/hiyouga/EasyR1
+- FlashRAG (MIT) — https://github.com/RUC-NLPIR/FlashRAG
+- vLLM (Apache-2.0) — https://github.com/vllm-project/vllm
+
+Full license texts are available in each project's repository.
